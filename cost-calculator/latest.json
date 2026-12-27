@@ -1,0 +1,15 @@
+{
+ "version": "1.1.0",
+ "notes": "App lock, sales reports, PDF and Excel sharing.",
+ "android": {
+  "code": 2,
+  "file": "cost-calculator-1.1.0.apk",
+  "sha256": "0880d5e63fc939e3cc01960a634b55ef24fcde9d7faf8ce42d67b634fab13e0b"
+ },
+ "windows": {
+  "file": "cost-calculator-1.1.0.asar.bin",
+  "sha256": "ce2ab69a91b752091e39b4e8ac228779a63d7967ebd77cd09a67bd240ed55644",
+  "shell": 1,
+  "sig": "Gw1M/wZMLoa0FPErk1IWVW+IaJ9vK5AOaFksUT2tSGIUAuGlLbxpxT0nkQ7RTzFbV3CD7VckqZQJiUWAP7QuDA=="
+ }
+}
